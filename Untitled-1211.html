@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apex Cycles - Thrill Redefined</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Customization for Inter font and theme -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-red': '#E30613',
+                        'dark-bg': '#101010',
+                        'dark-card': '#1C1C1C',
+                        'light-text': '#F5F5F5',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    backgroundImage: {
+                        'hero-pattern': "url('https://placehold.co/1920x1080/101010/F5F5F5?text=Motorbike+Speed')",
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* General styling for Inter font and smooth scrolling */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #101010; /* Dark background */
+            color: #F5F5F5; /* Light text */
+            scroll-behavior: smooth;
+        }
+
+        /* Custom glow effect for the main button */
+        .btn-glow {
+            transition: all 0.3s ease;
+            box-shadow: 0 0 15px rgba(227, 6, 19, 0.5);
+        }
+        .btn-glow:hover {
+            box-shadow: 0 0 25px rgba(227, 6, 19, 0.8), 0 0 5px rgba(227, 6, 19, 0.5);
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+
+    <!-- Header / Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-dark-bg/95 backdrop-blur-sm shadow-xl">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo/Brand -->
+                <a href="#" class="text-3xl font-bold tracking-widest text-primary-red uppercase">
+                    Apex Cycles
+                </a>
+                <!-- Navigation Links (Hidden on mobile) -->
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-light-text hover:text-primary-red transition duration-200">Home</a>
+                    <a href="#models" class="text-light-text hover:text-primary-red transition duration-200">Models</a>
+                    <a href="#adventure" class="text-light-text hover:text-primary-red transition duration-200">Adventure</a>
+                    <a href="#contact" class="text-light-text hover:text-primary-red transition duration-200">Contact</a>
+                </nav>
+                <!-- Mobile Menu Button (Hamburger) -->
+                <button id="mobile-menu-button" class="md:hidden p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-primary-red">
+                    <svg class="w-6 h-6 text-light-text" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-dark-bg border-t border-gray-700">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 flex flex-col items-center">
+                <a href="#home" class="block px-3 py-2 rounded-md text-base font-medium text-light-text hover:bg-gray-800 w-full text-center">Home</a>
+                <a href="#models" class="block px-3 py-2 rounded-md text-base font-medium text-light-text hover:bg-gray-800 w-full text-center">Models</a>
+                <a href="#adventure" class="block px-3 py-2 rounded-md text-base font-medium text-light-text hover:bg-gray-800 w-full text-center">Adventure</a>
+                <a href="#contact" class="block px-3 py-2 rounded-md text-base font-medium text-light-text hover:bg-gray-800 w-full text-center">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="relative h-[80vh] md:h-[90vh] bg-cover bg-center flex items-center bg-hero-pattern">
+            <div class="absolute inset-0 bg-black/60"></div>
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+                <h1 class="text-5xl sm:text-7xl font-extrabold tracking-tight text-light-text">
+                    THRILL. REDEFINED.
+                </h1>
+                <p class="mt-4 text-xl sm:text-2xl text-gray-300 max-w-3xl mx-auto">
+                    Experience the raw power and cutting-edge design of Apex Cycles' new 2026 lineup.
+                </p>
+                <div class="mt-10">
+                    <a href="#models" class="inline-flex items-center justify-center px-8 py-4 border border-transparent text-lg font-medium rounded-full text-white bg-primary-red hover:bg-red-700 btn-glow transition duration-300">
+                        Explore Models
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Models Section -->
+        <section id="models" class="py-20 bg-dark-bg">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-center text-light-text mb-12 border-b-2 border-primary-red pb-4 inline-block mx-auto">
+                    Featured Apex Models
+                </h2>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+                    <!-- Model Card 1: The Predator -->
+                    <div class="bg-dark-card rounded-xl shadow-2xl overflow-hidden transform hover:scale-[1.02] transition duration-300">
+                        <img src="https://placehold.co/600x400/363636/FFFFFF?text=Apex+Predator"
+                             onerror="this.onerror=null; this.src='https://placehold.co/600x400/363636/FFFFFF?text=Apex+Predator'"
+                             alt="Apex Predator Sport Bike" class="w-full h-48 object-cover object-center border-b border-gray-700">
+                        <div class="p-6">
+                            <h3 class="text-3xl font-bold text-primary-red mb-2">The Predator</h3>
+                            <p class="text-gray-400 text-sm mb-4">Hyper-Sport / 1200cc / 220 HP</p>
+                            <p class="text-light-text">
+                                Unrivaled speed and precision. Built for the track, optimized for the street. Aggressive styling and cutting-edge electronics.
+                            </p>
+                            <button onclick="showMessage('You clicked to view The Predator! A sales representative will be in touch.')"
+                                class="mt-6 w-full py-3 bg-primary-red text-light-text font-semibold rounded-lg hover:bg-red-700 transition duration-200">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Model Card 2: The Voyager -->
+                    <div class="bg-dark-card rounded-xl shadow-2xl overflow-hidden transform hover:scale-[1.02] transition duration-300">
+                        <img src="https://placehold.co/600x400/404040/FFFFFF?text=Apex+Voyager"
+                             onerror="this.onerror=null; this.src='https://placehold.co/600x400/404040/FFFFFF?text=Apex+Voyager'"
+                             alt="Apex Voyager Adventure Bike" class="w-full h-48 object-cover object-center border-b border-gray-700">
+                        <div class="p-6">
+                            <h3 class="text-3xl font-bold text-primary-red mb-2">The Voyager</h3>
+                            <p class="text-gray-400 text-sm mb-4">Adventure Touring / 1000cc / 110 HP</p>
+                            <p class="text-light-text">
+                                Conquer any terrain. Supreme comfort, massive range, and reliable performance for cross-continental journeys.
+                            </p>
+                            <button onclick="showMessage('You clicked to view The Voyager! A sales representative will be in touch.')"
+                                class="mt-6 w-full py-3 bg-primary-red text-light-text font-semibold rounded-lg hover:bg-red-700 transition duration-200">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Model Card 3: The Urbanite -->
+                    <div class="bg-dark-card rounded-xl shadow-2xl overflow-hidden transform hover:scale-[1.02] transition duration-300">
+                        <img src="https://placehold.co/600x400/303030/FFFFFF?text=Apex+Urbanite"
+                             onerror="this.onerror=null; this.src='https://placehold.co/600x400/303030/FFFFFF?text=Apex+Urbanite'"
+                             alt="Apex Urbanite Commuter Bike" class="w-full h-48 object-cover object-center border-b border-gray-700">
+                        <div class="p-6">
+                            <h3 class="text-3xl font-bold text-primary-red mb-2">The Urbanite</h3>
+                            <p class="text-gray-400 text-sm mb-4">City Cruiser / 300cc / 40 HP</p>
+                            <p class="text-light-text">
+                                Agile and efficient. The perfect companion for navigating city traffic with style and quick acceleration.
+                            </p>
+                            <button onclick="showMessage('You clicked to view The Urbanite! A sales representative will be in touch.')"
+                                class="mt-6 w-full py-3 bg-primary-red text-light-text font-semibold rounded-lg hover:bg-red-700 transition duration-200">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Lifestyle/Adventure Section -->
+        <section id="adventure" class="py-20 bg-dark-bg border-t border-gray-800">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row items-center gap-10">
+                    <div class="md:w-1/2">
+                        <h2 class="text-4xl font-bold text-light-text mb-6">
+                            Beyond the Ride: The Apex Lifestyle
+                        </h2>
+                        <p class="text-gray-400 mb-6 text-lg">
+                            An Apex Cycle is more than a machine—it’s a commitment to freedom, the open road, and endless discovery. Join a community that shares your passion for exploration.
+                        </p>
+                        <ul class="space-y-3 text-light-text">
+                            <li class="flex items-center">
+                                <!-- Checkmark Icon (Inline SVG) -->
+                                <svg class="w-5 h-5 text-primary-red mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                Global Rider Community
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-5 h-5 text-primary-red mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                Exclusive Track Day Events
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-5 h-5 text-primary-red mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                Advanced Riding Clinics
+                            </li>
+                        </ul>
+                        <a href="#" class="inline-block mt-8 px-6 py-3 border-2 border-primary-red text-primary-red font-semibold rounded-lg hover:bg-primary-red hover:text-light-text transition duration-300">
+                            Join the Club
+                        </a>
+                    </div>
+                    <div class="md:w-1/2 mt-10 md:mt-0">
+                        <img src="https://i.pinimg.com/474x/65/86/19/6586194bcbce46e973a953e7ea6cb78f.jpg"
+                             onerror="this.onerror=null; this.src='https://placehold.co/800x500/101010/FFFFFF?text=Rider+on+Open+Road'"
+                             alt="Rider on an open mountain road" class="w-full h-auto rounded-xl shadow-2xl border-2 border-gray-700">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action / Contact Form -->
+        <section id="contact" class="py-20 bg-dark-card">
+            <div class="max-w-xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-4xl font-bold text-light-text mb-4">
+                    Ready to Start Your Ride?
+                </h2>
+                <p class="text-gray-400 mb-8">
+                    Contact us today to schedule a test ride or get details on financing options.
+                </p>
+                <form onsubmit="handleFormSubmit(event)" class="space-y-4">
+                    <input type="text" placeholder="Your Name" required
+                        class="w-full p-3 bg-gray-700 text-light-text border-2 border-gray-600 rounded-lg focus:border-primary-red focus:ring-primary-red transition duration-200">
+                    <input type="email" placeholder="Your Email" required
+                        class="w-full p-3 bg-gray-700 text-light-text border-2 border-gray-600 rounded-lg focus:border-primary-red focus:ring-primary-red transition duration-200">
+                    <textarea placeholder="Your Message (e.g., I'm interested in The Predator)" rows="4" required
+                        class="w-full p-3 bg-gray-700 text-light-text border-2 border-gray-600 rounded-lg focus:border-primary-red focus:ring-primary-red transition duration-200"></textarea>
+                    <button type="submit" class="w-full py-3 bg-primary-red text-light-text font-semibold rounded-lg hover:bg-red-700 transition duration-200 btn-glow">
+                        Send Inquiry
+                    </button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark-bg border-t border-gray-800 py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-sm">
+                <!-- Company Info -->
+                <div>
+                    <h4 class="text-lg font-bold text-light-text mb-4">Apex Cycles</h4>
+                    <p class="text-gray-400">Thrills Redefined.</p>
+                    <p class="text-gray-400 mt-2">123 Apex Blvd, Performance City, 90210</p>
+                </div>
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-bold text-light-text mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#models" class="text-gray-400 hover:text-primary-red transition duration-200">Our Models</a></li>
+                        <li><a href="#adventure" class="text-gray-400 hover:text-primary-red transition duration-200">Lifestyle</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-primary-red transition duration-200">Test Ride</a></li>
+                    </ul>
+                </div>
+                <!-- Legal -->
+                <div>
+                    <h4 class="text-lg font-bold text-light-text mb-4">Legal</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-primary-red transition duration-200">Privacy Policy</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-primary-red transition duration-200">Terms of Service</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-primary-red transition duration-200">Warranty</a></li>
+                    </ul>
+                </div>
+                <!-- Social Media -->
+                <div>
+                    <h4 class="text-lg font-bold text-light-text mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <!-- Placeholder for Social Icons (using text/emoji for simplicity) -->
+                        <a href="#" class="text-gray-400 hover:text-primary-red transition duration-200 text-2xl">🏍️</a>
+                        <a href="#" class="text-gray-400 hover:text-primary-red transition duration-200 text-2xl">📸</a>
+                        <a href="#" class="text-gray-400 hover:text-primary-red transition duration-200 text-2xl">▶️</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="mt-10 pt-8 border-t border-gray-700 text-center text-gray-500">
+                &copy; <span id="current-year"></span> Apex Cycles. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Message Box Modal (Alternative to alert()) -->
+    <div id="message-modal" class="hidden fixed inset-0 bg-black bg-opacity-75 z-[100] flex items-center justify-center p-4" onclick="closeMessage()">
+        <div class="bg-dark-card p-6 rounded-xl shadow-2xl max-w-sm w-full text-center border-t-4 border-primary-red" onclick="event.stopPropagation()">
+            <h3 class="text-2xl font-bold text-primary-red mb-3">Notification</h3>
+            <p id="message-text" class="text-light-text mb-5"></p>
+            <button onclick="closeMessage()" class="w-full py-2 bg-primary-red text-light-text font-semibold rounded-lg hover:bg-red-700 transition duration-200">
+                OK
+            </button>
+        </div>
+    </div>
+
+    <script>
+        // --- Utility Functions ---
+
+        // Function to show the custom message box
+        function showMessage(message) {
+            const modal = document.getElementById('message-modal');
+            const messageText = document.getElementById('message-text');
+            messageText.textContent = message;
+            modal.classList.remove('hidden');
+        }
+
+        // Function to close the custom message box
+        function closeMessage() {
+            document.getElementById('message-modal').classList.add('hidden');
+        }
+
+        // --- Event Handlers ---
+
+        // Handle the contact form submission
+        function handleFormSubmit(event) {
+            event.preventDefault(); // Prevent actual form submission
+            showMessage('Thank you for your interest! We have received your inquiry and an Apex Cycles expert will contact you shortly.');
+            event.target.reset(); // Clear the form fields
+        }
+
+        // --- Initialization on Load ---
+
+        document.addEventListener('DOMContentLoaded', () => {
+            // Set the current year in the footer
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+
+            // Mobile menu toggle logic
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            mobileMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+                // Optional: Change icon to 'X' when open
+                // This uses the same icon path, just for demonstration
+                // In a real scenario, you'd swap paths or use a different component
+                const isHidden = mobileMenu.classList.contains('hidden');
+                mobileMenuButton.innerHTML = isHidden
+                    ? '<svg class="w-6 h-6 text-light-text" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>'
+                    : '<svg class="w-6 h-6 text-light-text" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>';
+            });
+
+            // Close mobile menu when a link is clicked
+            mobileMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                    mobileMenuButton.innerHTML = '<svg class="w-6 h-6 text-light-text" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>';
+                });
+            });
+        });
+    </script>
+</body>
+</html>
